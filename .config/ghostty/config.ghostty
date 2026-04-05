@@ -1,0 +1,2 @@
+command = /bin/zsh --login
+font-family = "CaskaydiaMono Nerd Font"

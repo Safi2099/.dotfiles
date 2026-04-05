@@ -43,11 +43,8 @@ export LESS="-R"
 
 # --- Zsh Specifics ---
 
-# fzf Setup (Updated for Zsh)
-# Arch puts the fzf completion script here:
-source /usr/share/fzf/key-bindings.zsh
-source /usr/share/fzf/completion.zsh
-export FZF_ALT_C_COMMAND='fd --type d'
+# fzf Setup
+source <(fzf --zsh)
 
 # History (Zsh requires explicit setup for history to persist)
 HISTFILE=~/.zsh_history
