@@ -1,3 +1,7 @@
 command = /bin/zsh --login
 font-family = "CaskaydiaMono Nerd Font"
+
+# Keybinds
 keybind = ctrl+backspace=text:\x17
+keybind = ctrl+left=esc:b
+keybind = ctrl+right=esc:f
