@@ -27,7 +27,3 @@ setopt SHARE_HISTORY
 # Syntax highlighting
 [[ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && \
     source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-
-# Ghost-text autosuggestions
-# [[ -f /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && \
-    # source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
