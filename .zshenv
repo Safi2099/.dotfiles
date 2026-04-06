@@ -7,3 +7,4 @@ export PURE_GIT_PULL_CHECK=0
 
 export PATH="$HOME/.local/bin:$PATH"
 
+export FZF_ALT_C_COMMAND="fd --type d --hidden --follow --exclude .git --exclude node_modules . $HOME"
