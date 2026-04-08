@@ -15,6 +15,7 @@ alias grep='grep --color=always'
 alias diff='diff --color=always'
 
 # Setup fzf
+export FZF_ALT_C_COMMAND='fd --type d --exclude .git'
 source <(fzf --zsh)
 
 # History
@@ -27,3 +28,8 @@ setopt SHARE_HISTORY
 # Syntax highlighting
 [[ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && \
     source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# Home and end keys
+bindkey "^[[H" beginning-of-line
+bindkey "^[[F" end-of-line
+
