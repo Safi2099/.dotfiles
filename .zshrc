@@ -15,7 +15,7 @@ alias grep='grep --color=always'
 alias diff='diff --color=always'
 
 # Setup fzf
-export FZF_ALT_C_COMMAND='fd --type d --exclude .git'
+export FZF_ALT_C_COMMAND='fd --type d'  # Needs to be here because of load order
 source <(fzf --zsh)
 
 # History
