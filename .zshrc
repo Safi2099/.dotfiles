@@ -33,3 +33,5 @@ setopt SHARE_HISTORY
 bindkey "^[[H" beginning-of-line
 bindkey "^[[F" end-of-line
 
+# Remove package install suggestions after typing invalid command
+unfunction command_not_found_handler
