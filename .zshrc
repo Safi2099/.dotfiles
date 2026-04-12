@@ -34,4 +34,6 @@ bindkey "^[[H" beginning-of-line
 bindkey "^[[F" end-of-line
 
 # Remove package install suggestions after typing invalid command
-unfunction command_not_found_handler
+if (( $+functions[command_not_found_handler] )); then
+    unfunction command_not_found_handler
+fi
