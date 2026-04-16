@@ -10,6 +10,7 @@ alias vim='nvim'
 alias open='xdg-open'
 alias sql='sqlite3'
 alias make50='make -f ~/.makefiles/cs50/Makefile'
+alias makeme='make -f ~/.makefiles/me/Makefile'
 alias ls='ls --color=always'
 alias grep='grep --color=always'
 alias diff='diff --color=always'
@@ -32,6 +33,10 @@ setopt SHARE_HISTORY
 # Home and end keys
 bindkey "^[[H" beginning-of-line
 bindkey "^[[F" end-of-line
+
+# Treat / and . as word boundaries
+autoload -U select-word-style
+select-word-style bash
 
 # Remove package install suggestions after typing invalid command
 if (( $+functions[command_not_found_handler] )); then
