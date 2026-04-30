@@ -30,9 +30,12 @@ setopt SHARE_HISTORY
 [[ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && \
     source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-# Home and end keys
+# Keybinds
 bindkey "^[[H" beginning-of-line
 bindkey "^[[F" end-of-line
+bindkey '^H' backward-kill-word
+bindkey "^[[1;5D" backward-word
+bindkey "^[[1;5C" forward-word
 
 # Treat / and . as word boundaries
 autoload -U select-word-style
