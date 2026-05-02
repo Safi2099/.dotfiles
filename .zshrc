@@ -45,3 +45,7 @@ select-word-style bash
 if (( $+functions[command_not_found_handler] )); then
     unfunction command_not_found_handler
 fi
+
+# Make autocompletion case insensitive
+autoload -Uz compinit && compinit
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
