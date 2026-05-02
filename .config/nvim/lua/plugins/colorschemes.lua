@@ -2,6 +2,15 @@
 
 return {
     {
+        "sainnhe/gruvbox-material",
+        lazy = false,
+        priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("gruvbox-material")
+        end,
+    },
+
+    {
         "folke/tokyonight.nvim",
         lazy = true,
         -- priority = 1000,
@@ -9,15 +18,33 @@ return {
             vim.cmd.colorscheme("tokyonight-night")
         end,
     },
-    { "rose-pine/neovim", name = "rose-pine", lazy = true },
-    { "rebelot/kanagawa.nvim", lazy = true },
-    { "catppuccin/nvim", name = "catppuccin", lazy = true },
+
     {
-        "sainnhe/gruvbox-material",
-        lazy = false,
-        priority = 1000,
+        "rose-pine/neovim",
+        name = "rose-pine",
+        lazy = true,
+        -- priority = 1000,
         config = function()
-            vim.cmd.colorscheme("gruvbox-material")
+            vim.cmd.colorscheme("rose-pine")
+        end,
+    },
+
+    {
+        "rebelot/kanagawa.nvim",
+        lazy = true,
+        -- priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("kanagawa")
+        end,
+    },
+
+    {
+        "catppuccin/nvim",
+        name = "catppuccin",
+        lazy = true,
+        -- priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("catppuccin")
         end,
     },
 }
