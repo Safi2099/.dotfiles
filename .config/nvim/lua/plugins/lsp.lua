@@ -119,7 +119,7 @@ return {
                 clangd = {},
                 html = {},
                 cssls = {},
-                ts_ls = {},
+                tsgo = {},
                 basedpyright = {},
                 -- rust_analyzer = {},
                 -- gopls = {},
@@ -145,7 +145,7 @@ return {
             --
             -- You can press `g?` for help in this menu.
             local ensure_installed = {
-                "typescript-language-server",
+                "tsgo",
                 "html-lsp",
                 "css-lsp",
                 "stylua",
