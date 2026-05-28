@@ -49,3 +49,4 @@ vim.keymap.set("n", "<C-k>", "<C-w><C-k>", { desc = "Move focus to the upper win
 
 -- Make CTRL + Backspace delete words in insert mode
 vim.keymap.set("i", "<C-BS>", "<C-w>", { desc = "Delete by word" })
+vim.keymap.set({ "i", "c" }, "<C-h>", "<C-w>", { noremap = true, silent = true })
