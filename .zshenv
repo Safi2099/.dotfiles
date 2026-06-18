@@ -6,3 +6,5 @@ export LESS="-R"
 export PURE_GIT_PULL_CHECK=0
 
 export PATH="$HOME/.local/bin:$PATH"
+
+export EDITOR='nvim'
