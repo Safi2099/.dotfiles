@@ -56,3 +56,6 @@ fi
 # Make autocompletion case insensitive
 autoload -Uz compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
+
+# EMSDK
+source /home/safi/emsdk/emsdk_env.sh > /dev/null 2>&1
