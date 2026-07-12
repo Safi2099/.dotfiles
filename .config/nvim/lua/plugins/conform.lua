@@ -38,7 +38,7 @@ return {
                     "ruff_organize_imports",
                     "ruff_format",
                 },
-                javascript = {},
+                javascript = { "prettierd" },
                 html = {},
                 css = {},
                 markdown = {},
