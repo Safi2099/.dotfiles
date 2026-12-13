@@ -60,5 +60,10 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 # EMSDK
 source /home/safi/emsdk/emsdk_env.sh > /dev/null 2>&1
 
+# For OpenBangla Keyboard
+export GTK_IM_MODULE=ibus
+export QT_IM_MODULE=ibus
+export XMODIFIERS=@im=ibus
+
 # SLSsteam: Add wrapper to PATH
 export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
