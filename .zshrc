@@ -59,3 +59,6 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 
 # EMSDK
 source /home/safi/emsdk/emsdk_env.sh > /dev/null 2>&1
+
+# SLSsteam: Add wrapper to PATH
+export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
