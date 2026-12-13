@@ -3,8 +3,8 @@
 return {
     {
         "sainnhe/gruvbox-material",
-        lazy = false,
-        priority = 1000,
+        lazy = true,
+        -- priority = 1000,
         config = function()
             vim.cmd.colorscheme("gruvbox-material")
         end,
@@ -22,8 +22,8 @@ return {
     {
         "rose-pine/neovim",
         name = "rose-pine",
-        lazy = true,
-        -- priority = 1000,
+        lazy = false,
+        priority = 1000,
         config = function()
             vim.cmd.colorscheme("rose-pine")
         end,
