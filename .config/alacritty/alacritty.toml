@@ -21,3 +21,13 @@ opacity = 0.95
 
 [terminal.shell]
 program = "tmux"
+
+[[keyboard.bindings]]
+key = "Tab"
+mods = "Control"
+chars = "\uE000"
+
+[[keyboard.bindings]]
+key = "Tab"
+mods = "Control|Shift"
+chars = "\uE001"
