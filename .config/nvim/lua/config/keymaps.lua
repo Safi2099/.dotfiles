@@ -1,9 +1,11 @@
 -- [[ Basic Keymaps ]]
 --  See `:help vim.keymap.set()`
 
--- Clear highlights on search when pressing <Esc> in normal mode
---  See `:help hlsearch`
-vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
+-- Clear search highlights and multicursors on <Esc>
+vim.keymap.set("n", "<Esc>", function()
+    vim.cmd("nohlsearch")
+    vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1)
+end)
 
 -- Diagnostic Config & Keymaps
 -- See :help vim.diagnostic.Opts
@@ -20,13 +22,12 @@ vim.diagnostic.config({
     -- Auto open the float, so you can easily read the errors when jumping with `[d` and `]d`
     jump = {
         on_jump = function(diagnostic, bufnr)
-        if diagnostic then
-            vim.diagnostic.open_float({ bufnr = bufnr, scope = "cursor", focus = false })
+            if diagnostic then
+                vim.diagnostic.open_float({ bufnr = bufnr, scope = "cursor", focus = false })
             end
-            end,
+        end,
     },
 })
-
 
 vim.keymap.set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostic [Q]uickfix list" })
 
@@ -44,15 +45,6 @@ vim.keymap.set("n", "<down>", '<cmd>echo "Use j to down!!"<CR>')
 -- Make the cursor get automatically centered when doing CTRL+D and CTRL+U
 vim.keymap.set("n", "<C-u>", "<C-u>zz")
 vim.keymap.set("n", "<C-d>", "<C-d>zz")
-
--- Keybinds to make split navigation easier.
---  Use CTRL+<hjkl> to switch between windows
---
---  See `:help wincmd` for a list of all window commands
-vim.keymap.set("n", "<C-h>", "<C-w><C-h>", { desc = "Move focus to the left window" })
-vim.keymap.set("n", "<C-l>", "<C-w><C-l>", { desc = "Move focus to the right window" })
-vim.keymap.set("n", "<C-j>", "<C-w><C-j>", { desc = "Move focus to the lower window" })
-vim.keymap.set("n", "<C-k>", "<C-w><C-k>", { desc = "Move focus to the upper window" })
 
 -- Make CTRL + Backspace delete words in insert mode
 vim.keymap.set("i", "<C-BS>", "<C-w>", { desc = "Delete by word" })
