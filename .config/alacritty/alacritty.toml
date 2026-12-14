@@ -14,7 +14,7 @@ family = "CaskaydiaMono Nerd Font"
 style = "Italic"
 
 [general]
-import = ["~/.config/alacritty/themes/themes/catppuccin_mocha.toml"]
+import = ["~/.config/alacritty/themes/themes/breeze.toml"]
 
 [window]
 opacity = 0.95

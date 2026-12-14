@@ -95,14 +95,6 @@ return {
                 ruff = {
                     cmd = { "ruff", "server" },
                 },
-
-                lua_ls = {
-                    settings = {
-                        Lua = {
-                            diagnostics = { globals = { "vim" } },
-                        },
-                    },
-                },
             }
 
             -- Tools managed by Mason
