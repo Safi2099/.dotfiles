@@ -59,7 +59,7 @@ autoload -Uz compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 
 # EMSDK
-source /home/safi/emsdk/emsdk_env.sh > /dev/null 2>&1
+source "$HOME/Projects/clones/emsdk/emsdk_env.sh" > /dev/null 2>&1
 
 # For OpenBangla Keyboard
 export GTK_IM_MODULE=ibus
@@ -70,7 +70,7 @@ export XMODIFIERS=@im=ibus
 export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
 
 # bun completions
-[ -s "/home/safi/.bun/_bun" ] && source "/home/safi/.bun/_bun"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 # bun
 export BUN_INSTALL="$HOME/.bun"
