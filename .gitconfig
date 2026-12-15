@@ -1,6 +1,6 @@
 # This is Git's per-user configuration file.
 [user]
-	name = S.M. Safi
+	name = Safi2099
 	email = smshafi2099@gmail.com
 [core]
 	editor = nvim
