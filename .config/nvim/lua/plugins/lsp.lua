@@ -52,12 +52,6 @@ return {
             vim.lsp.config("*", { capabilities = require("blink.cmp").get_lsp_capabilities() })
 
             -- Servers not shipped in nvim-lspconfig / installed outside Mason
-            vim.lsp.config("tsc", {
-                cmd = { "tsc", "--lsp", "--stdio" },
-                filetypes = { "typescript", "typescriptreact", "javascript", "javascriptreact" },
-                root_markers = { "tsconfig.json", "package.json", ".git" },
-            })
-
             vim.lsp.config("ty", {
                 cmd = { "ty", "server" },
                 filetypes = { "python" },
@@ -65,7 +59,7 @@ return {
             })
 
             require("mason-tool-installer").setup({
-                ensure_installed = { "html-lsp", "css-lsp", "clangd", "clang-format", "stylua", "biome" },
+                ensure_installed = { "html-lsp", "css-lsp", "clangd", "clang-format", "tsc", "stylua", "biome" },
             })
 
             -- ruff's default cmd is already `ruff server`
