@@ -3,6 +3,7 @@
 local ensure_installed = {
     "bash",
     "c",
+    "cpp",
     "css",
     "diff",
     "html",
@@ -96,29 +97,27 @@ return {
             vim.api.nvim_create_autocmd("FileType", {
                 group = vim.api.nvim_create_augroup("treesitter_auto", { clear = true }),
                 callback = function(ev)
-                    local lang = vim.treesitter.language.get_lang(ev.match) or ev.match
+                    if vim.tbl_contains(ignore_filetype, ev.match) then
+                        return
+                    end
+
+                    local lang = vim.treesitter.language.get_lang(ev.match)
                     if not lang then
                         return
                     end
 
-                    if vim.tbl_contains(ignore_filetype, lang) then
-                        return
+                    local function start()
+                        if vim.api.nvim_buf_is_valid(ev.buf) then
+                            pcall(vim.treesitter.start, ev.buf, lang)
+                            vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+                        end
                     end
 
-                    -- Only call install when the parser is genuinely absent.
-                    -- get_installed() is a cheap in-memory lookup after the first
-                    -- call; no I/O is involved.
-                    local have = {}
-                    for _, l in ipairs(ts.get_installed()) do
-                        have[l] = true
+                    if vim.tbl_contains(ts.get_installed(), lang) then
+                        start()
+                    elseif vim.tbl_contains(ts.get_available(), lang) then
+                        ts.install({ lang }):await(start)
                     end
-
-                    if not have[lang] then
-                        local ok, task = pcall(ts.install, { lang }, { summary = true })
-                    end
-
-                    -- Highlighting
-                    pcall(vim.treesitter.start, ev.buf, lang)
                 end,
             })
         end,

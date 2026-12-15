@@ -32,6 +32,7 @@ return {
             end
 
             require("mini.icons").setup()
+            MiniIcons.mock_nvim_web_devicons()
             require("mini.git").setup()
 
             require("mini.diff").setup({

@@ -12,7 +12,7 @@ end)
 vim.diagnostic.config({
     update_in_insert = false,
     severity_sort = true,
-    float = { border = "rounded", source = "if_many" },
+    float = { source = "if_many" },
     underline = { severity = vim.diagnostic.severity.ERROR },
 
     -- Can switch between these as you prefer
@@ -48,4 +48,4 @@ vim.keymap.set("n", "<C-d>", "<C-d>zz")
 
 -- Make CTRL + Backspace delete words in insert mode
 vim.keymap.set("i", "<C-BS>", "<C-w>", { desc = "Delete by word" })
-vim.keymap.set({ "i", "c" }, "<C-h>", "<C-w>", { noremap = true, silent = true })
+vim.keymap.set({ "i", "c" }, "<C-h>", "<C-w>", { silent = true })

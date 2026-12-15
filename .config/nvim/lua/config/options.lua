@@ -37,7 +37,7 @@ vim.o.smartcase = true
 vim.o.signcolumn = "yes"
 
 -- Decrease update time
-vim.o.updatetime = 50
+vim.o.updatetime = 250
 
 -- Decrease mapped sequence wait time
 vim.o.timeoutlen = 300
@@ -73,3 +73,6 @@ vim.o.confirm = true
 
 -- Prefer no wrapping lines
 vim.opt.wrap = false
+
+-- Border for all floating windows
+vim.o.winborder = "rounded"
