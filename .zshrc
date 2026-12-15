@@ -14,6 +14,7 @@ alias makeme='make -f ~/.makefiles/me/Makefile'
 alias ls='ls --color=always'
 alias grep='grep --color=always'
 alias diff='diff --color=always'
+alias cat="bat"
 
 # Setup fzf
 export FZF_ALT_C_COMMAND='fd --type d'  # Needs to be here because of load order
