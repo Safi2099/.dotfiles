@@ -65,11 +65,11 @@ return {
             })
 
             require("mason-tool-installer").setup({
-                ensure_installed = { "html-lsp", "css-lsp", "clangd", "clang-format", "stylua", "prettierd" },
+                ensure_installed = { "html-lsp", "css-lsp", "clangd", "clang-format", "stylua", "biome" },
             })
 
             -- ruff's default cmd is already `ruff server`
-            vim.lsp.enable({ "clangd", "html", "cssls", "ruff", "ty", "tsc" })
+            vim.lsp.enable({ "clangd", "html", "cssls", "ruff", "ty", "tsc", "biome" })
         end,
     },
 }

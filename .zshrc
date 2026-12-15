@@ -68,3 +68,10 @@ export XMODIFIERS=@im=ibus
 
 # SLSsteam: Add wrapper to PATH
 export PATH="$HOME/.local/share/SLSsteam/path:$PATH"
+
+# bun completions
+[ -s "/home/safi/.bun/_bun" ] && source "/home/safi/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
