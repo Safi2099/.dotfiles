@@ -1,5 +1,0 @@
-CompileFlags:
-  Add: [
-    "-isystem",
-    "/home/safi/emsdk/upstream/emscripten/cache/sysroot/include"
-  ]
