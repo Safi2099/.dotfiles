@@ -76,3 +76,6 @@ vim.opt.wrap = false
 
 -- Border for all floating windows
 vim.o.winborder = "rounded"
+
+-- Enable new UI
+require("vim._core.ui2").enable()
